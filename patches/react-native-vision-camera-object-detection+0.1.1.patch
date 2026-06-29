@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-vision-camera-object-detection/android/src/main/java/com/visioncameraobjectdetection/ObjectDetectionFrameProcessorPlugin.kt b/node_modules/react-native-vision-camera-object-detection/android/src/main/java/com/visioncameraobjectdetection/ObjectDetectionFrameProcessorPlugin.kt
+index 9417945..dac8234 100644
+--- a/node_modules/react-native-vision-camera-object-detection/android/src/main/java/com/visioncameraobjectdetection/ObjectDetectionFrameProcessorPlugin.kt
++++ b/node_modules/react-native-vision-camera-object-detection/android/src/main/java/com/visioncameraobjectdetection/ObjectDetectionFrameProcessorPlugin.kt
+@@ -54,7 +54,7 @@ class ObjectDetectionFrameProcessorPlugin(proxy: VisionCameraProxy, options: Map
+         try {
+             val detectedObjects: List<DetectedObject> = Tasks.await(task)
+             val array = createDetectedObjectsArray(detectedObjects)
+-            return array.toArrayList()
++            return ArrayList(array.toArrayList().filterNotNull())
+         } catch (ex: Exception) {}
+ 
+         return arrayListOf()

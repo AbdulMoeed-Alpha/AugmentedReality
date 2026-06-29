@@ -33,8 +33,10 @@
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
-	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<key>NFCReaderUsageDescription</key>
+	<string>Scan nearby NFC tags to read their saved information.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Capture room surfaces so augmented reality placement suggestions can be previewed.</string>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
